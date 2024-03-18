@@ -7,3 +7,7 @@ Microsoft Portfolio for AI
 
 Machine Learning Platform
 ![image](https://github.com/letspeak/AI-ML-Journey/assets/11434332/c34fe0d4-c674-439b-95d6-c88304df4fa6)
+
+
+Machine Learning Operations 
+![image](https://github.com/letspeak/AI-ML-Journey/assets/11434332/30bc6694-69ce-4f26-8fcc-0dd762792704)
